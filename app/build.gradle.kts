@@ -1,9 +1,9 @@
 import cn.hx.plugin.junkcode.ext.JunkCodeConfig
 
 plugins {
-    alias(libs.plugins.android.application)
-    alias(libs.plugins.android.junk.code)
-    alias(libs.plugins.dexcount)
+    id("com.android.application")
+    id("io.github.qq549631030.android-junk-code")
+    id("com.getkeepsafe.dexcount")
 }
 
 android {
@@ -229,12 +229,12 @@ if (project.properties["PLUGIN_ENABLE"].toString().toBoolean()) {
 }
 
 dependencies {
-    implementation(libs.androidx.core.ktx)
-    implementation(libs.androidx.appcompat)
-    implementation(libs.material)
-    implementation(libs.androidx.activity)
-    implementation(libs.androidx.constraintlayout)
-    testImplementation(libs.junit)
-    androidTestImplementation(libs.androidx.junit)
-    androidTestImplementation(libs.androidx.espresso.core)
+    implementation("androidx.core:core-ktx:1.17.0")
+    implementation("androidx.appcompat:appcompat:1.7.1")
+    implementation("com.google.android.material:material:1.13.0")
+    implementation("androidx.activity:activity:1.12.4")
+    implementation("androidx.constraintlayout:constraintlayout:2.2.1")
+    testImplementation("junit:junit:4.13.2")
+    androidTestImplementation("androidx.test.ext:junit:1.3.0")
+    androidTestImplementation("androidx.test.espresso:espresso-core:3.7.0")
 }

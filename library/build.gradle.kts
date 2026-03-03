@@ -1,7 +1,7 @@
 import com.vanniktech.maven.publish.MavenPublishBaseExtension
 
 plugins {
-    alias(libs.plugins.kotlin.jvm)
+    id("org.jetbrains.kotlin.jvm")
 }
 
 if (project.properties["publishToMaven"].toString().toBoolean()) {
@@ -35,7 +35,7 @@ java {
 }
 
 dependencies {
-    compileOnly(libs.android.gradlePlugin.api)
+    compileOnly("com.android.tools.build:gradle-api:7.4.0")
     implementation(gradleKotlinDsl())
-    implementation(libs.javapoet)
+    implementation("com.squareup:javapoet:1.13.0")
 }
