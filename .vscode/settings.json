@@ -168,6 +168,7 @@
     // 禁用可能干扰编辑的功能
     // ================================
     "vim.handleKeys": {},
-    "kiroAgent.configureMCP": "Disabled"
+    "kiroAgent.configureMCP": "Disabled",
+    "java.compile.nullAnalysis.mode": "automatic"
   }
   
